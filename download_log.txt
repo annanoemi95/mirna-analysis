@@ -1,0 +1,735 @@
+
+--- Inizio download file FASTA in 'fasta_output' ---
+
+[FASTA] Elaborazione gene: ERBB2
+  -> Salvato canonico umano: fasta_output/ERBB2/ERBB2_human_canonical_ENST00000269571.fasta (Len: 4557)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Pan_paniscus_ENSPPAT00000060300.fasta (Diff: 108 | Len: 4665)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato alternativo (lunghezza più simile): fasta_output/ERBB2/ERBB2_Sus_scrofa_ENSSSCT00000088146.fasta (Diff: 72 | Len: 4485)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Callithrix_jacchus_ENSCJAT00000001919.fasta (Diff: 18 | Len: 4575)
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Equus_asinus_ENSEAST00005059632.fasta (Diff: 495 | Len: 5052)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/ERBB2/ERBB2_Equus_caballus_ENSECAT00000109769.fasta (Diff: 257 | Len: 4814)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/ERBB2/ERBB2_Felis_catus_ENSFCTT00005057948.fasta (Diff: 591 | Len: 5148)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Ictidomys_tridecemlineatus_ENSSTOT00000003767.fasta (Diff: 127 | Len: 4684)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Bos_taurus_ENSBTAT00000127516.fasta (Diff: 1 | Len: 4556)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Canis_lupus_familiaris_ENSCAFT00845021300.fasta (Diff: 58 | Len: 4615)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/ERBB2/ERBB2_Oryctolagus_cuniculus_ENSOCUT00000060398.fasta (Diff: 617 | Len: 3940)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per ERBB2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/ERBB2?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Dasypus_novemcinctus_ENSDNOT00000015673.fasta (Diff: 210 | Len: 4347)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Heterocephalus_glaber_female_ENSHGLT00000014308.fasta (Diff: 415 | Len: 4972)
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 1735 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Gallus_gallus_ENSGALT00010059723.fasta (Diff: 235 | Len: 4792)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 2446 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Macaca_mulatta_ENSMMUT00000097899.fasta (Diff: 243 | Len: 4314)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Rattus_norvegicus_ENSRNOT00000049070.fasta (Diff: 430 | Len: 4987)
+  [FASTA] Verifica specie: Capra_hircus
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Capra_hircus_ENSCHIT00000039591.fasta (Diff: 804 | Len: 3753)
+  [FASTA] Verifica specie: Danio_rerio
+    -> Salvato canonico: fasta_output/ERBB2/ERBB2_Danio_rerio_ENSDART00000003932.fasta (Diff: 464 | Len: 4093)
+
+[FASTA] Elaborazione gene: BAK1
+  -> Salvato canonico umano: fasta_output/BAK1/BAK1_human_canonical_ENST00000374467.fasta (Len: 2170)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Pan_paniscus_ENSPPAT00000035608.fasta (Diff: 17 | Len: 2187)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Sus_scrofa_ENSSSCT00000106981.fasta (Diff: 75 | Len: 2095)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Callithrix_jacchus_ENSCJAT00000098888.fasta (Diff: 33 | Len: 2203)
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Equus_asinus_ENSEAST00005051896.fasta (Diff: 111 | Len: 2059)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Equus_caballus_ENSECAT00000025691.fasta (Diff: 53 | Len: 2117)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Felis_catus_ENSFCTT00005073490.fasta (Diff: 154 | Len: 2324)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 1036 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Bos_taurus_ENSBTAT00000000549.fasta (Diff: 29 | Len: 2141)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BAK1/BAK1_Canis_lupus_familiaris_ENSCAFT00845041630.fasta (Diff: 88 | Len: 2082)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Oryctolagus_cuniculus_ENSOCUT00000033373.fasta (Diff: 335 | Len: 1835)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per BAK1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/BAK1?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Dasypus_novemcinctus_ENSDNOT00000050633.fasta (Diff: 841 | Len: 1329)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+  [!] Errore nella ricerca specie Heterocephalus_glaber_female per BAK1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Heterocephalus_glaber_female/BAK1?expand=1
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 1525 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BAK1/BAK1_Gallus_gallus_ENSGALT00010066910.fasta (Diff: 572 | Len: 2742)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BAK1/BAK1_Xenopus_tropicalis_ENSXETT00000097745.fasta (Diff: 595 | Len: 1575)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BAK1/BAK1_Macaca_mulatta_ENSMMUT00000048329.fasta (Diff: 37 | Len: 2133)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/BAK1/BAK1_Rattus_norvegicus_ENSRNOT00000000576.fasta (Diff: 235 | Len: 1935)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 1534 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per BAK1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/BAK1?expand=1
+
+[FASTA] Elaborazione gene: ADAMTS4
+  -> Salvato canonico umano: fasta_output/ADAMTS4/ADAMTS4_human_canonical_ENST00000367996.fasta (Len: 9777)
+  [FASTA] Verifica specie: Pan_paniscus
+    [!] Trascritto selezionato per Pan_paniscus differisce troppo in lunghezza dal canonico umano (Diff 5357 > 1000). Nessun download.
+  [FASTA] Verifica specie: Sus_scrofa
+    [!] Trascritto selezionato per Sus_scrofa differisce troppo in lunghezza dal canonico umano (Diff 6051 > 1000). Nessun download.
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 7263 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 6286 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    [!] Trascritto selezionato per Equus_caballus differisce troppo in lunghezza dal canonico umano (Diff 6054 > 1000). Nessun download.
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/ADAMTS4/ADAMTS4_Felis_catus_ENSFCTT00005040490.fasta (Diff: 353 | Len: 10130)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 6039 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 6056 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    [!] Trascritto selezionato per Canis_lupus_familiaris differisce troppo in lunghezza dal canonico umano (Diff 6783 > 1000). Nessun download.
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 7221 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per ADAMTS4: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/ADAMTS4?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 5938 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 6027 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 5651 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 6336 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 5719 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    [!] Trascritto selezionato per Macaca_mulatta differisce troppo in lunghezza dal canonico umano (Diff 7263 > 1000). Nessun download.
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 6055 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 4746 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per ADAMTS4: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/ADAMTS4?expand=1
+
+[FASTA] Elaborazione gene: BCL2
+  -> Salvato canonico umano: fasta_output/BCL2/BCL2_human_canonical_ENST00000333681.fasta (Len: 6881)
+  [FASTA] Verifica specie: Pan_paniscus
+    [!] Trascritto selezionato per Pan_paniscus differisce troppo in lunghezza dal canonico umano (Diff 6299 > 1000). Nessun download.
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/BCL2/BCL2_Sus_scrofa_ENSSSCT00000039416.fasta (Diff: 462 | Len: 6419)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 5875 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 4890 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BCL2/BCL2_Equus_caballus_ENSECAT00000103417.fasta (Diff: 663 | Len: 7544)
+  [FASTA] Verifica specie: Felis_catus
+    [!] Trascritto selezionato per Felis_catus differisce troppo in lunghezza dal canonico umano (Diff 2799 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 6293 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 5012 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    [!] Trascritto selezionato per Canis_lupus_familiaris differisce troppo in lunghezza dal canonico umano (Diff 5540 > 1000). Nessun download.
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+  [!] Errore nella ricerca specie Oryctolagus_cuniculus per BCL2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Oryctolagus_cuniculus/BCL2?expand=1
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per BCL2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/BCL2?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 2417 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 4961 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 6332 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 2950 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 4885 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    [!] Trascritto selezionato per Macaca_mulatta differisce troppo in lunghezza dal canonico umano (Diff 5285 > 1000). Nessun download.
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 5020 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 5078 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per BCL2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/BCL2?expand=1
+
+[FASTA] Elaborazione gene: BCL2L2
+  -> Salvato canonico umano: fasta_output/BCL2L2/BCL2L2_human_canonical_ENST00000250405.fasta (Len: 3526)
+  [FASTA] Verifica specie: Pan_paniscus
+  [!] Errore nella ricerca specie Pan_paniscus per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Pan_paniscus/BCL2L2?expand=1
+  [FASTA] Verifica specie: Sus_scrofa
+    [!] Trascritto selezionato per Sus_scrofa differisce troppo in lunghezza dal canonico umano (Diff 2533 > 1000). Nessun download.
+  [FASTA] Verifica specie: Callithrix_jacchus
+  [!] Errore nella ricerca specie Callithrix_jacchus per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Callithrix_jacchus/BCL2L2?expand=1
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 1935 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+  [!] Errore nella ricerca specie Equus_caballus per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Equus_caballus/BCL2L2?expand=1
+  [FASTA] Verifica specie: Felis_catus
+  [!] Errore nella ricerca specie Felis_catus per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Felis_catus/BCL2L2?expand=1
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 1268 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BCL2L2/BCL2L2_Bos_taurus_ENSBTAT00000026248.fasta (Diff: 170 | Len: 3356)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+  [!] Errore nella ricerca specie Canis_lupus_familiaris per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Canis_lupus_familiaris/BCL2L2?expand=1
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 2944 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/BCL2L2?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 2167 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 1744 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 1543 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+  [!] Errore nella ricerca specie Gallus_gallus per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Gallus_gallus/BCL2L2?expand=1
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 1664 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+  [!] Errore nella ricerca specie Macaca_mulatta per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Macaca_mulatta/BCL2L2?expand=1
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/BCL2L2/BCL2L2_Rattus_norvegicus_ENSRNOT00000020409.fasta (Diff: 151 | Len: 3677)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 2944 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per BCL2L2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/BCL2L2?expand=1
+
+[FASTA] Elaborazione gene: HK2
+  -> Salvato canonico umano: fasta_output/HK2/HK2_human_canonical_ENST00000290573.fasta (Len: 5626)
+  [FASTA] Verifica specie: Pan_paniscus
+    [!] Trascritto selezionato per Pan_paniscus differisce troppo in lunghezza dal canonico umano (Diff 1385 > 1000). Nessun download.
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/HK2/HK2_Sus_scrofa_ENSSSCT00000009047.fasta (Diff: 328 | Len: 5298)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 2872 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 1672 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/HK2/HK2_Equus_caballus_ENSECAT00000129718.fasta (Diff: 78 | Len: 5548)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/HK2/HK2_Felis_catus_ENSFCTT00005030310.fasta (Diff: 108 | Len: 5518)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+  [!] Errore nella ricerca specie Ictidomys_tridecemlineatus per HK2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ictidomys_tridecemlineatus/HK2?expand=1
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 1672 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/HK2/HK2_Canis_lupus_familiaris_ENSCAFT00845029857.fasta (Diff: 729 | Len: 4897)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+  [!] Errore nella ricerca specie Oryctolagus_cuniculus per HK2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Oryctolagus_cuniculus/HK2?expand=1
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per HK2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/HK2?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/HK2/HK2_Dasypus_novemcinctus_ENSDNOT00000012326.fasta (Diff: 212 | Len: 5414)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+  [!] Errore nella ricerca specie Heterocephalus_glaber_female per HK2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Heterocephalus_glaber_female/HK2?expand=1
+  [FASTA] Verifica specie: Cavia_porcellus
+  [!] Errore nella ricerca specie Cavia_porcellus per HK2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Cavia_porcellus/HK2?expand=1
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 1011 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 2356 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    [!] Trascritto selezionato per Macaca_mulatta differisce troppo in lunghezza dal canonico umano (Diff 1391 > 1000). Nessun download.
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 1993 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 2872 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+    [!] Trascritto selezionato per Danio_rerio differisce troppo in lunghezza dal canonico umano (Diff 2295 > 1000). Nessun download.
+
+[FASTA] Elaborazione gene: IL6R
+  -> Salvato canonico umano: fasta_output/IL6R/IL6R_human_canonical_ENST00000368485.fasta (Len: 5764)
+  [FASTA] Verifica specie: Pan_paniscus
+    [!] Trascritto selezionato per Pan_paniscus differisce troppo in lunghezza dal canonico umano (Diff 2450 > 1000). Nessun download.
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato alternativo (lunghezza più simile): fasta_output/IL6R/IL6R_Sus_scrofa_ENSSSCT00000083601.fasta (Diff: 596 | Len: 5168)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 4357 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 3086 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/IL6R/IL6R_Equus_caballus_ENSECAT00000025853.fasta (Diff: 579 | Len: 5185)
+  [FASTA] Verifica specie: Felis_catus
+  [!] Errore nella ricerca specie Felis_catus per IL6R: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Felis_catus/IL6R?expand=1
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 1238 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 3124 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/IL6R/IL6R_Canis_lupus_familiaris_ENSCAFT00845025805.fasta (Diff: 871 | Len: 4893)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 3927 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per IL6R: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/IL6R?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/IL6R/IL6R_Dasypus_novemcinctus_ENSDNOT00000037641.fasta (Diff: 708 | Len: 5056)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 3148 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/IL6R/IL6R_Cavia_porcellus_ENSCPOT00000034053.fasta (Diff: 736 | Len: 6500)
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 3931 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 3466 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato alternativo (lunghezza più simile): fasta_output/IL6R/IL6R_Macaca_mulatta_ENSMMUT00000083047.fasta (Diff: 28 | Len: 5736)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 1225 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 4438 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+    [!] Trascritto selezionato per Danio_rerio differisce troppo in lunghezza dal canonico umano (Diff 1759 > 1000). Nessun download.
+
+[FASTA] Elaborazione gene: LIN28A
+  -> Salvato canonico umano: fasta_output/LIN28A/LIN28A_human_canonical_ENST00000326279.fasta (Len: 3975)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/LIN28A/LIN28A_Pan_paniscus_ENSPPAT00000052618.fasta (Diff: 46 | Len: 4021)
+  [FASTA] Verifica specie: Sus_scrofa
+    [!] Trascritto selezionato per Sus_scrofa differisce troppo in lunghezza dal canonico umano (Diff 3152 > 1000). Nessun download.
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 3107 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 2128 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    [!] Trascritto selezionato per Equus_caballus differisce troppo in lunghezza dal canonico umano (Diff 2519 > 1000). Nessun download.
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/LIN28A/LIN28A_Felis_catus_ENSFCTT00005075719.fasta (Diff: 496 | Len: 3479)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 3342 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 2076 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    [!] Trascritto selezionato per Canis_lupus_familiaris differisce troppo in lunghezza dal canonico umano (Diff 2156 > 1000). Nessun download.
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+  [!] Errore nella ricerca specie Oryctolagus_cuniculus per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Oryctolagus_cuniculus/LIN28A?expand=1
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/LIN28A?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+  [!] Errore nella ricerca specie Dasypus_novemcinctus per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Dasypus_novemcinctus/LIN28A?expand=1
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+  [!] Errore nella ricerca specie Heterocephalus_glaber_female per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Heterocephalus_glaber_female/LIN28A?expand=1
+  [FASTA] Verifica specie: Cavia_porcellus
+  [!] Errore nella ricerca specie Cavia_porcellus per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Cavia_porcellus/LIN28A?expand=1
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato canonico: fasta_output/LIN28A/LIN28A_Gallus_gallus_ENSGALT00010040299.fasta (Diff: 245 | Len: 3730)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 2401 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+  [!] Errore nella ricerca specie Macaca_mulatta per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Macaca_mulatta/LIN28A?expand=1
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/LIN28A/LIN28A_Rattus_norvegicus_ENSRNOT00000141154.fasta (Diff: 453 | Len: 3522)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Nessun trascritto protein_coding valido per Capra_hircus.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per LIN28A: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/LIN28A?expand=1
+
+[FASTA] Elaborazione gene: MCL1
+  -> Salvato canonico umano: fasta_output/MCL1/MCL1_human_canonical_ENST00000369026.fasta (Len: 3950)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Pan_paniscus_ENSPPAT00000054432.fasta (Diff: 205 | Len: 4155)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Sus_scrofa_ENSSSCT00000038126.fasta (Diff: 11 | Len: 3939)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 2885 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 1697 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Equus_caballus_ENSECAT00000019974.fasta (Diff: 31 | Len: 3919)
+  [FASTA] Verifica specie: Felis_catus
+    [!] Trascritto selezionato per Felis_catus differisce troppo in lunghezza dal canonico umano (Diff 2645 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    [!] Trascritto selezionato per Ictidomys_tridecemlineatus differisce troppo in lunghezza dal canonico umano (Diff 2948 > 1000). Nessun download.
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Bos_taurus_ENSBTAT00000020159.fasta (Diff: 63 | Len: 3887)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Canis_lupus_familiaris_ENSCAFT00845032721.fasta (Diff: 161 | Len: 4111)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 2681 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per MCL1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/MCL1?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 2897 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 1872 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Cavia_porcellus_ENSCPOT00000033938.fasta (Diff: 79 | Len: 4029)
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 1112 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Xenopus_tropicalis_ENSXETT00000056124.fasta (Diff: 909 | Len: 3041)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/MCL1/MCL1_Macaca_mulatta_ENSMMUT00000092899.fasta (Diff: 1 | Len: 3949)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 1696 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 1247 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per MCL1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/MCL1?expand=1
+
+[FASTA] Elaborazione gene: MUC1
+  -> Salvato canonico umano: fasta_output/MUC1/MUC1_human_canonical_ENST00000620103.fasta (Len: 1811)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/MUC1/MUC1_Pan_paniscus_ENSPPAT00000055013.fasta (Diff: 419 | Len: 1392)
+  [FASTA] Verifica specie: Sus_scrofa
+  [!] Errore nella ricerca specie Sus_scrofa per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Sus_scrofa/MUC1?expand=1
+  [FASTA] Verifica specie: Callithrix_jacchus
+  [!] Errore nella ricerca specie Callithrix_jacchus per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Callithrix_jacchus/MUC1?expand=1
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/MUC1/MUC1_Equus_asinus_ENSEAST00005046667.fasta (Diff: 927 | Len: 2738)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/MUC1/MUC1_Equus_caballus_ENSECAT00000116077.fasta (Diff: 617 | Len: 2428)
+  [FASTA] Verifica specie: Felis_catus
+  [!] Errore nella ricerca specie Felis_catus per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Felis_catus/MUC1?expand=1
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+  [!] Errore nella ricerca specie Ictidomys_tridecemlineatus per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ictidomys_tridecemlineatus/MUC1?expand=1
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/MUC1/MUC1_Bos_taurus_ENSBTAT00000086494.fasta (Diff: 322 | Len: 2133)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/MUC1/MUC1_Canis_lupus_familiaris_ENSCAFT00845023239.fasta (Diff: 131 | Len: 1942)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/MUC1/MUC1_Oryctolagus_cuniculus_ENSOCUT00000027816.fasta (Diff: 417 | Len: 1394)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/MUC1?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+  [!] Errore nella ricerca specie Dasypus_novemcinctus per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Dasypus_novemcinctus/MUC1?expand=1
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+  [!] Errore nella ricerca specie Heterocephalus_glaber_female per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Heterocephalus_glaber_female/MUC1?expand=1
+  [FASTA] Verifica specie: Cavia_porcellus
+  [!] Errore nella ricerca specie Cavia_porcellus per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Cavia_porcellus/MUC1?expand=1
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/MUC1/MUC1_Gallus_gallus_ENSGALT00010057655.fasta (Diff: 106 | Len: 1917)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 1116 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/MUC1/MUC1_Macaca_mulatta_ENSMMUT00000065983.fasta (Diff: 359 | Len: 1452)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 1199 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    -> Salvato canonico: fasta_output/MUC1/MUC1_Capra_hircus_ENSCHIT00000033317.fasta (Diff: 74 | Len: 1737)
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per MUC1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/MUC1?expand=1
+
+[FASTA] Elaborazione gene: PIK3CD
+  -> Salvato canonico umano: fasta_output/PIK3CD/PIK3CD_human_canonical_ENST00000377346.fasta (Len: 5412)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/PIK3CD/PIK3CD_Pan_paniscus_ENSPPAT00000047858.fasta (Diff: 187 | Len: 5225)
+  [FASTA] Verifica specie: Sus_scrofa
+    [!] Trascritto selezionato per Sus_scrofa differisce troppo in lunghezza dal canonico umano (Diff 1524 > 1000). Nessun download.
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 2007 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Equus_asinus_ENSEAST00005066563.fasta (Diff: 751 | Len: 4661)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Equus_caballus_ENSECAT00000007780.fasta (Diff: 344 | Len: 5068)
+  [FASTA] Verifica specie: Felis_catus
+    [!] Trascritto selezionato per Felis_catus differisce troppo in lunghezza dal canonico umano (Diff 11570 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Ictidomys_tridecemlineatus_ENSSTOT00000037900.fasta (Diff: 234 | Len: 5178)
+  [FASTA] Verifica specie: Bos_taurus
+    [!] Trascritto selezionato per Bos_taurus differisce troppo in lunghezza dal canonico umano (Diff 1399 > 1000). Nessun download.
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Canis_lupus_familiaris_ENSCAFT00845051229.fasta (Diff: 691 | Len: 6103)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 2292 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per PIK3CD: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/PIK3CD?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 1580 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 1093 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Cavia_porcellus_ENSCPOT00000013075.fasta (Diff: 179 | Len: 5233)
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 1835 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+  [!] Errore nella ricerca specie Xenopus_tropicalis per PIK3CD: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Xenopus_tropicalis/PIK3CD?expand=1
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato alternativo (lunghezza più simile): fasta_output/PIK3CD/PIK3CD_Macaca_mulatta_ENSMMUT00000104640.fasta (Diff: 25 | Len: 5437)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Rattus_norvegicus_ENSRNOT00000095643.fasta (Diff: 501 | Len: 4911)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 2277 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+    -> Salvato canonico: fasta_output/PIK3CD/PIK3CD_Danio_rerio_ENSDART00000006120.fasta (Diff: 426 | Len: 4986)
+
+[FASTA] Elaborazione gene: RPS6KA1
+  -> Salvato canonico umano: fasta_output/RPS6KA1/RPS6KA1_human_canonical_ENST00000374168.fasta (Len: 3192)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Pan_paniscus_ENSPPAT00000059931.fasta (Diff: 443 | Len: 3635)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Sus_scrofa_ENSSSCT00000044862.fasta (Diff: 318 | Len: 3510)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Callithrix_jacchus_ENSCJAT00000019300.fasta (Diff: 536 | Len: 2656)
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Equus_asinus_ENSEAST00005005758.fasta (Diff: 222 | Len: 2970)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Equus_caballus_ENSECAT00000018592.fasta (Diff: 372 | Len: 3564)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/RPS6KA1/RPS6KA1_Felis_catus_ENSFCTT00005076427.fasta (Diff: 167 | Len: 3025)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Ictidomys_tridecemlineatus_ENSSTOT00000039647.fasta (Diff: 119 | Len: 3073)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Bos_taurus_ENSBTAT00000110529.fasta (Diff: 8 | Len: 3184)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Canis_lupus_familiaris_ENSCAFT00845021081.fasta (Diff: 437 | Len: 3629)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Oryctolagus_cuniculus_ENSOCUT00000064031.fasta (Diff: 750 | Len: 2442)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per RPS6KA1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/RPS6KA1?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    [!] Trascritto selezionato per Dasypus_novemcinctus differisce troppo in lunghezza dal canonico umano (Diff 2961 > 1000). Nessun download.
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Heterocephalus_glaber_female_ENSHGLT00000019481.fasta (Diff: 2 | Len: 3194)
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/RPS6KA1/RPS6KA1_Cavia_porcellus_ENSCPOT00000041243.fasta (Diff: 436 | Len: 3628)
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/RPS6KA1/RPS6KA1_Gallus_gallus_ENSGALT00010034813.fasta (Diff: 102 | Len: 3294)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Xenopus_tropicalis_ENSXETT00000080974.fasta (Diff: 25 | Len: 3217)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Macaca_mulatta_ENSMMUT00000031106.fasta (Diff: 79 | Len: 3113)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Rattus_norvegicus_ENSRNOT00000102878.fasta (Diff: 3 | Len: 3195)
+  [FASTA] Verifica specie: Capra_hircus
+    -> Salvato canonico: fasta_output/RPS6KA1/RPS6KA1_Capra_hircus_ENSCHIT00000021937.fasta (Diff: 909 | Len: 2283)
+  [FASTA] Verifica specie: Danio_rerio
+    -> Salvato alternativo (lunghezza più simile): fasta_output/RPS6KA1/RPS6KA1_Danio_rerio_ENSDART00000044378.fasta (Diff: 210 | Len: 3402)
+
+[FASTA] Elaborazione gene: SGPL1
+  -> Salvato canonico umano: fasta_output/SGPL1/SGPL1_human_canonical_ENST00000373202.fasta (Len: 5778)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/SGPL1/SGPL1_Pan_paniscus_ENSPPAT00000048164.fasta (Diff: 174 | Len: 5604)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato alternativo (lunghezza più simile): fasta_output/SGPL1/SGPL1_Sus_scrofa_ENSSSCT00000042658.fasta (Diff: 247 | Len: 5531)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 3385 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 2878 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    [!] Trascritto selezionato per Equus_caballus differisce troppo in lunghezza dal canonico umano (Diff 1365 > 1000). Nessun download.
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/SGPL1/SGPL1_Felis_catus_ENSFCTT00005034863.fasta (Diff: 288 | Len: 5490)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/SGPL1/SGPL1_Ictidomys_tridecemlineatus_ENSSTOT00000002356.fasta (Diff: 57 | Len: 5721)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/SGPL1/SGPL1_Bos_taurus_ENSBTAT00000080801.fasta (Diff: 477 | Len: 5301)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    [!] Trascritto selezionato per Canis_lupus_familiaris differisce troppo in lunghezza dal canonico umano (Diff 1468 > 1000). Nessun download.
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+  [!] Errore nella ricerca specie Oryctolagus_cuniculus per SGPL1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Oryctolagus_cuniculus/SGPL1?expand=1
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per SGPL1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/SGPL1?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/SGPL1/SGPL1_Dasypus_novemcinctus_ENSDNOT00000031648.fasta (Diff: 572 | Len: 5206)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+  [!] Errore nella ricerca specie Heterocephalus_glaber_female per SGPL1: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Heterocephalus_glaber_female/SGPL1?expand=1
+  [FASTA] Verifica specie: Cavia_porcellus
+    [!] Trascritto selezionato per Cavia_porcellus differisce troppo in lunghezza dal canonico umano (Diff 3869 > 1000). Nessun download.
+  [FASTA] Verifica specie: Gallus_gallus
+    [!] Trascritto selezionato per Gallus_gallus differisce troppo in lunghezza dal canonico umano (Diff 1026 > 1000). Nessun download.
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    [!] Trascritto selezionato per Xenopus_tropicalis differisce troppo in lunghezza dal canonico umano (Diff 3360 > 1000). Nessun download.
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/SGPL1/SGPL1_Macaca_mulatta_ENSMMUT00000060135.fasta (Diff: 16 | Len: 5794)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 3565 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 3831 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+    -> Salvato alternativo (lunghezza più simile): fasta_output/SGPL1/SGPL1_Danio_rerio_ENSDART00000189333.fasta (Diff: 126 | Len: 5652)
+
+[FASTA] Elaborazione gene: SMO
+  -> Salvato canonico umano: fasta_output/SMO/SMO_human_canonical_ENST00000249373.fasta (Len: 3977)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/SMO/SMO_Pan_paniscus_ENSPPAT00000040940.fasta (Diff: 16 | Len: 3961)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/SMO/SMO_Sus_scrofa_ENSSSCT00000018039.fasta (Diff: 322 | Len: 3655)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 1613 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/SMO/SMO_Equus_asinus_ENSEAST00005013627.fasta (Diff: 410 | Len: 3567)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/SMO/SMO_Equus_caballus_ENSECAT00000040794.fasta (Diff: 434 | Len: 4411)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/SMO/SMO_Felis_catus_ENSFCTT00005020719.fasta (Diff: 155 | Len: 4132)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/SMO/SMO_Ictidomys_tridecemlineatus_ENSSTOT00000011439.fasta (Diff: 173 | Len: 4150)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/SMO/SMO_Bos_taurus_ENSBTAT00000017670.fasta (Diff: 303 | Len: 3674)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/SMO/SMO_Canis_lupus_familiaris_ENSCAFT00845036542.fasta (Diff: 501 | Len: 3476)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/SMO/SMO_Oryctolagus_cuniculus_ENSOCUT00000034002.fasta (Diff: 263 | Len: 4240)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per SMO: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/SMO?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/SMO/SMO_Dasypus_novemcinctus_ENSDNOT00000044014.fasta (Diff: 921 | Len: 4898)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    -> Salvato canonico: fasta_output/SMO/SMO_Heterocephalus_glaber_female_ENSHGLT00000005708.fasta (Diff: 404 | Len: 3573)
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/SMO/SMO_Cavia_porcellus_ENSCPOT00000013254.fasta (Diff: 576 | Len: 3401)
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato canonico: fasta_output/SMO/SMO_Gallus_gallus_ENSGALT00010013144.fasta (Diff: 557 | Len: 3420)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato canonico: fasta_output/SMO/SMO_Xenopus_tropicalis_ENSXETT00000079091.fasta (Diff: 720 | Len: 4697)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/SMO/SMO_Macaca_mulatta_ENSMMUT00000016955.fasta (Diff: 938 | Len: 3039)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/SMO/SMO_Rattus_norvegicus_ENSRNOT00000080223.fasta (Diff: 81 | Len: 3896)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 1634 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+    [!] Trascritto selezionato per Danio_rerio differisce troppo in lunghezza dal canonico umano (Diff 2235 > 1000). Nessun download.
+
+[FASTA] Elaborazione gene: STARD13
+  -> Salvato canonico umano: fasta_output/STARD13/STARD13_human_canonical_ENST00000336934.fasta (Len: 5915)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/STARD13/STARD13_Pan_paniscus_ENSPPAT00000054072.fasta (Diff: 304 | Len: 5611)
+  [FASTA] Verifica specie: Sus_scrofa
+  [!] Errore nella ricerca specie Sus_scrofa per STARD13: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Sus_scrofa/STARD13?expand=1
+  [FASTA] Verifica specie: Callithrix_jacchus
+    [!] Trascritto selezionato per Callithrix_jacchus differisce troppo in lunghezza dal canonico umano (Diff 2222 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_asinus
+    [!] Trascritto selezionato per Equus_asinus differisce troppo in lunghezza dal canonico umano (Diff 1277 > 1000). Nessun download.
+  [FASTA] Verifica specie: Equus_caballus
+    [!] Trascritto selezionato per Equus_caballus differisce troppo in lunghezza dal canonico umano (Diff 1111 > 1000). Nessun download.
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Felis_catus_ENSFCTT00005054402.fasta (Diff: 301 | Len: 6216)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/STARD13/STARD13_Ictidomys_tridecemlineatus_ENSSTOT00000035377.fasta (Diff: 561 | Len: 5354)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/STARD13/STARD13_Bos_taurus_ENSBTAT00000132123.fasta (Diff: 41 | Len: 5874)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Canis_lupus_familiaris_ENSCAFT00845052342.fasta (Diff: 819 | Len: 5096)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    [!] Trascritto selezionato per Oryctolagus_cuniculus differisce troppo in lunghezza dal canonico umano (Diff 1127 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per STARD13: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/STARD13?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Dasypus_novemcinctus_ENSDNOT00000032070.fasta (Diff: 220 | Len: 6135)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 1328 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Cavia_porcellus_ENSCPOT00000048311.fasta (Diff: 114 | Len: 6029)
+  [FASTA] Verifica specie: Gallus_gallus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/STARD13/STARD13_Gallus_gallus_ENSGALT00010015734.fasta (Diff: 305 | Len: 6220)
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Xenopus_tropicalis_ENSXETT00000094168.fasta (Diff: 927 | Len: 4988)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Macaca_mulatta_ENSMMUT00000091408.fasta (Diff: 125 | Len: 5790)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/STARD13/STARD13_Rattus_norvegicus_ENSRNOT00000001446.fasta (Diff: 329 | Len: 5586)
+  [FASTA] Verifica specie: Capra_hircus
+    [!] Trascritto selezionato per Capra_hircus differisce troppo in lunghezza dal canonico umano (Diff 2451 > 1000). Nessun download.
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per STARD13: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/STARD13?expand=1
+
+[FASTA] Elaborazione gene: TACSTD2
+  -> Salvato canonico umano: fasta_output/TACSTD2/TACSTD2_human_canonical_ENST00000371225.fasta (Len: 1820)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Pan_paniscus_ENSPPAT00000012481.fasta (Diff: 848 | Len: 972)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Sus_scrofa_ENSSSCT00000004241.fasta (Diff: 191 | Len: 2011)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Callithrix_jacchus_ENSCJAT00000031142.fasta (Diff: 123 | Len: 1697)
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Equus_asinus_ENSEAST00005067204.fasta (Diff: 362 | Len: 2182)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato alternativo (lunghezza più simile): fasta_output/TACSTD2/TACSTD2_Equus_caballus_ENSECAT00000005124.fasta (Diff: 448 | Len: 2268)
+  [FASTA] Verifica specie: Felis_catus
+    [!] Trascritto selezionato per Felis_catus differisce troppo in lunghezza dal canonico umano (Diff 4294 > 1000). Nessun download.
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Ictidomys_tridecemlineatus_ENSSTOT00000002083.fasta (Diff: 857 | Len: 963)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Bos_taurus_ENSBTAT00000005750.fasta (Diff: 797 | Len: 2617)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Canis_lupus_familiaris_ENSCAFT00845012039.fasta (Diff: 293 | Len: 1527)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Oryctolagus_cuniculus_ENSOCUT00000013889.fasta (Diff: 836 | Len: 984)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/TACSTD2?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Dasypus_novemcinctus_ENSDNOT00000035070.fasta (Diff: 860 | Len: 960)
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    [!] Trascritto selezionato per Heterocephalus_glaber_female differisce troppo in lunghezza dal canonico umano (Diff 1112 > 1000). Nessun download.
+  [FASTA] Verifica specie: Cavia_porcellus
+  [!] Errore nella ricerca specie Cavia_porcellus per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Cavia_porcellus/TACSTD2?expand=1
+  [FASTA] Verifica specie: Gallus_gallus
+  [!] Errore nella ricerca specie Gallus_gallus per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Gallus_gallus/TACSTD2?expand=1
+  [FASTA] Verifica specie: Xenopus_tropicalis
+  [!] Errore nella ricerca specie Xenopus_tropicalis per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Xenopus_tropicalis/TACSTD2?expand=1
+  [FASTA] Verifica specie: Macaca_mulatta
+  [!] Errore nella ricerca specie Macaca_mulatta per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Macaca_mulatta/TACSTD2?expand=1
+  [FASTA] Verifica specie: Rattus_norvegicus
+    [!] Trascritto selezionato per Rattus_norvegicus differisce troppo in lunghezza dal canonico umano (Diff 4253 > 1000). Nessun download.
+  [FASTA] Verifica specie: Capra_hircus
+    -> Salvato canonico: fasta_output/TACSTD2/TACSTD2_Capra_hircus_ENSCHIT00000018105.fasta (Diff: 872 | Len: 948)
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per TACSTD2: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/TACSTD2?expand=1
+
+[FASTA] Elaborazione gene: TNF
+  -> Salvato canonico umano: fasta_output/TNF/TNF_human_canonical_ENST00000449264.fasta (Len: 1678)
+  [FASTA] Verifica specie: Pan_paniscus
+    -> Salvato canonico: fasta_output/TNF/TNF_Pan_paniscus_ENSPPAT00000019411.fasta (Diff: 10 | Len: 1668)
+  [FASTA] Verifica specie: Sus_scrofa
+    -> Salvato canonico: fasta_output/TNF/TNF_Sus_scrofa_ENSSSCT00000104535.fasta (Diff: 1 | Len: 1679)
+  [FASTA] Verifica specie: Callithrix_jacchus
+    -> Salvato canonico: fasta_output/TNF/TNF_Callithrix_jacchus_ENSCJAT00000082686.fasta (Diff: 10 | Len: 1668)
+  [FASTA] Verifica specie: Equus_asinus
+    -> Salvato canonico: fasta_output/TNF/TNF_Equus_asinus_ENSEAST00005050974.fasta (Diff: 172 | Len: 1850)
+  [FASTA] Verifica specie: Equus_caballus
+    -> Salvato canonico: fasta_output/TNF/TNF_Equus_caballus_ENSECAT00000002048.fasta (Diff: 500 | Len: 1178)
+  [FASTA] Verifica specie: Felis_catus
+    -> Salvato canonico: fasta_output/TNF/TNF_Felis_catus_ENSFCTT00005060143.fasta (Diff: 446 | Len: 2124)
+  [FASTA] Verifica specie: Ictidomys_tridecemlineatus
+    -> Salvato canonico: fasta_output/TNF/TNF_Ictidomys_tridecemlineatus_ENSSTOT00000012881.fasta (Diff: 976 | Len: 702)
+  [FASTA] Verifica specie: Bos_taurus
+    -> Salvato canonico: fasta_output/TNF/TNF_Bos_taurus_ENSBTAT00000035815.fasta (Diff: 146 | Len: 1824)
+  [FASTA] Verifica specie: Canis_lupus_familiaris
+    -> Salvato alternativo (lunghezza più simile): fasta_output/TNF/TNF_Canis_lupus_familiaris_ENSCAFT00845018639.fasta (Diff: 829 | Len: 849)
+  [FASTA] Verifica specie: Oryctolagus_cuniculus
+    -> Salvato canonico: fasta_output/TNF/TNF_Oryctolagus_cuniculus_ENSOCUT00000006696.fasta (Diff: 11 | Len: 1667)
+  [FASTA] Verifica specie: Ovis_aries
+  [!] Errore nella ricerca specie Ovis_aries per TNF: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Ovis_aries/TNF?expand=1
+  [FASTA] Verifica specie: Dasypus_novemcinctus
+  [!] Errore nella ricerca specie Dasypus_novemcinctus per TNF: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Dasypus_novemcinctus/TNF?expand=1
+  [FASTA] Verifica specie: Heterocephalus_glaber_female
+    -> Salvato alternativo (lunghezza più simile): fasta_output/TNF/TNF_Heterocephalus_glaber_female_ENSHGLT00000019567.fasta (Diff: 124 | Len: 1554)
+  [FASTA] Verifica specie: Cavia_porcellus
+    -> Salvato canonico: fasta_output/TNF/TNF_Cavia_porcellus_ENSCPOT00000002375.fasta (Diff: 46 | Len: 1632)
+  [FASTA] Verifica specie: Gallus_gallus
+  [!] Errore nella ricerca specie Gallus_gallus per TNF: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Gallus_gallus/TNF?expand=1
+  [FASTA] Verifica specie: Xenopus_tropicalis
+    -> Salvato canonico: fasta_output/TNF/TNF_Xenopus_tropicalis_ENSXETT00000005341.fasta (Diff: 127 | Len: 1805)
+  [FASTA] Verifica specie: Macaca_mulatta
+    -> Salvato canonico: fasta_output/TNF/TNF_Macaca_mulatta_ENSMMUT00000056699.fasta (Diff: 976 | Len: 702)
+  [FASTA] Verifica specie: Rattus_norvegicus
+    -> Salvato canonico: fasta_output/TNF/TNF_Rattus_norvegicus_ENSRNOT00000001110.fasta (Diff: 162 | Len: 1840)
+  [FASTA] Verifica specie: Capra_hircus
+    -> Salvato canonico: fasta_output/TNF/TNF_Capra_hircus_ENSCHIT00000012026.fasta (Diff: 973 | Len: 705)
+  [FASTA] Verifica specie: Danio_rerio
+  [!] Errore nella ricerca specie Danio_rerio per TNF: 400 Client Error: Bad Request for url: https://rest.ensembl.org/lookup/symbol/Danio_rerio/TNF?expand=1
+
+[FASTA] Processo di download completato con successo!

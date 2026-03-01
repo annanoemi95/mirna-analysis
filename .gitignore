@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project-specific outputs
+# Ignoriamo i file JSON di output dell'API
+analisi_geni_output.json
+
+# Ignoriamo i log
+failed_downloads_report.txt
+
+# Ignoriamo le cartelle massicce contenenti le sequenze scaricate
+fasta_output/
+fasta_canonicals_output/
+
+# Ignoriamo i file temporanei FASTA fusi (combined_*.fasta)
+*.fasta
+
+# Ignoriamo i risultati degli allineamenti spaziosi
+*.clustal
+analisi_geni_output.xlsx

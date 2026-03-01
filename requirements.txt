@@ -1,0 +1,10 @@
+# Requisiti di sistema e librerie per miRNA-Analysis Pipeline
+requests==2.31.0
+biopython==1.81
+pandas==2.2.0
+openpyxl==3.1.2
+
+# Nota di sistema:
+# È inoltre richiesta l'installazione a livello OS del tool binario MAFFT
+# Ubuntu/Debian: sudo apt-get install mafft
+# macOS (Homebrew): brew install mafft
